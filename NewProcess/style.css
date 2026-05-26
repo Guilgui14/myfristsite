@@ -1,0 +1,202 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    }
+    body{
+        background:rgb(0, 0, 0);
+        font-family: 'Poppins', sans-serif;
+    
+    }
+   header {
+  display: flex ;             /* Alinha logo e nav lado a lado */
+  justify-content: space-between; /* Joga a logo pra esquerda e nav pra direita */
+  align-items: center;       /* Centraliza verticalmente */
+  padding: 1px 2%; 
+  box-shadow:  #6f19f1aa 1px 2px 90px ;
+}
+
+.logo img {
+  width: 156px;              /* Ajuste o tamanho da sua logo aqui */
+  display: block;   /* Deixa a logo com cantos arredondados */
+
+}
+/* Container do menu (a <ul>) */
+.MenudeOpcao {
+  display: flex;
+  list-style: none;
+  gap: 10px;        /* Espaço pequeno entre os links, como na imagem */
+  padding: 10px;   /* Um pouco de respiro interno */
+  align-items: center; /* Garante alinhamento vertical */
+}
+
+/* Estilo padrão de todos os links (antes de passar o mouse) */
+.MenudeOpcao a {
+  text-decoration: none;
+  color: #c0c0f0;   /* Uma cor mais clara e suave para os itens inativos */
+  font-family: sans-serif;
+  font-weight: bold; /* Texto em negrito, como na imagem */
+  
+  /* Pulo do Gato: Espaçamento e Formato Pílula */
+  padding: 12px 25px; /* Padding generoso nas laterais para formato pílula */
+  border-radius: 50px; /* Arredondamento total */
+  background-color: transparent; /* Começa sem fundo */
+
+  /* Transição Suave */
+  transition: all 0.9s ease; /* Transição rápida e suave */
+}
+
+/* --- EFEITO: Link ATIVO ou com MOUSE EM CIMA (Hover) --- */
+.MenudeOpcao a.ativo, 
+.MenudeOpcao a:hover {
+  color: white; /* Texto fica branco puro */
+  
+  /* Gradiente ou Cor Sólida de Fundo */
+  background: linear-gradient(135deg, #4edbd8, #266dd3); /* O gradiente da imagem */
+  
+  /* Sombra suave para dar profundidade (opcional, mas fica lindo) */
+  box-shadow: 0 4px 15px rgba(38, 109, 211, 0.4);
+}
+
+
+main {
+    background: url(/imagens/fotoheader.png) no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    flex-wrap: wrap;              /* ← ADICIONAR: permite quebrar linha */
+    justify-content: space-between;
+    align-items: center;
+    min-height: 100vh;
+    padding: 0 10%;
+    align-content: center;        /* ← ADICIONAR: centraliza verticalmente o bloco superior */
+}
+
+.content-wrapper {
+    z-index: 2; /* Garante que o texto fique acima de qualquer fundo */
+    width: 100%;
+}
+
+section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px; /* Espaço entre os elementos dentro da seção */
+}
+
+
+.conteudo{
+    background: rgba(255, 255, 255, 0.13);
+    padding: 56px;
+    border-radius: 30px 96px 30px 96px;
+    color: white;
+    max-width: 380px;
+    display: flex; /* ← ADD THIS: stacks h1 and p vertically */
+    gap: 6px;               /* ← ADD THIS: space between h1 and p */
+}
+
+
+.imagempc img {
+    width: 75%;
+    margin-left: 86px; /* Ajuste o tamanho da imagem do computador */
+    height: auto; /* Mantém a proporção da imagem */
+    border-radius: 260px 12px;  /* Deixa a imagem com cantos arredondados */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); /* Sombra para dar profundidade */
+    /*filter: drop-shadow(0 1px 2px  #8245e4aa); /* Sombra colorida para combinar com o tema */
+}
+
+
+
+
+h1 {
+    font-size: 3.5rem; /* Tamanho responsivo */
+    color: #eee6e6; /* Ou a cor que preferir */
+    line-height: 1.1;
+    margin-bottom: 15px;
+}
+
+/* O container garante que o texto não "vaze" para fora da seção */
+.marquee-container {
+    width: 100%;                  /* ← garante que ocupe linha própria */
+    overflow: hidden;
+    white-space: nowrap;
+    background: transparent; /* Fundo transparente para não interferir no design */
+    padding: 30px 6; /* Dá um pouco de espaço interno para o texto respirar */
+    position: relative;
+    margin-top: 40px;             /* ← PREENCHER: espaço acima da faixa */
+    align-self: flex-end;         /* ← empurra para baixo dentro do flex */
+}
+
+/* A animação propriamente dita */
+.marquee-text {
+  display: inline-block;
+  padding-left: 100%; /* Começa a animação com o texto empurrado para a direita */
+  animation: scroll-right 23s linear infinite;
+  font-family: sans-serif;
+  font-size: 3.5rem;
+  color: #f0f0f0;
+  line-height: 1.1;
+  margin-bottom: 15px;
+}
+
+/* Definindo o movimento */
+@keyframes scroll-right {
+  0% {
+    transform: translateX(-100%); /* Começa totalmente à esquerda, fora da visão */
+  }
+  100% {
+    transform: translateX(100%); /* Termina totalmente à direita, fora da visão */
+  }
+}
+
+
+
+
+
+
+
+/*
+.Secondemenuoptions{
+  background-color: #266dd3;
+  width: 60%;
+  height: 400px;
+  border-radius: 20px;
+  box-shadow: 0px 40px -6px rgba(255, 255, 255, 0.119);
+  transition: transform 0.5s ease;
+  position: absolute;
+  margin-top: 20px;
+
+}
+
+
+.Secondemenuoptions:hover{
+  background-color: #840efa;
+  box-shadow: 0px 32px 50px -8px rgba(2,2,28, 0.616);
+  transform: translateX(90px);
+  
+}
+*/
+/* Responsividade para Celulares */
+@media (max-width: 480px) {
+    header {
+        padding: 15px;
+        flex-direction: row; /* Mantém logo e menu na mesma linha se forem pequenos */
+    }
+
+    .logo img {
+        width: 100px; /* Logo menor no celular */
+    }
+
+    .MenudeOpcao {
+        display:flexbox; /* Esconde o menu horizontal no mobile para não esmagar */
+    }
+
+    /* Opcional: Criar um menu simples para mobile */
+    .content-wrapper {
+        margin-top: 50px; /* Dá espaço para não bater no header */
+    }
+
+    h1 {
+        font-size: 1.8rem; /* Diminui o texto para não quebrar muitas linhas */
+    }
+}

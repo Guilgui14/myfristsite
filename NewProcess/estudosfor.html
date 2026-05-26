@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios Apai Bingão</title>
+    <link rel="stylesheet" href="estudos.css">
+   
+ <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+   
+</head>
+<body>
+
+
+    <Header> 
+<h1> Bingão da Apae 2027</h1>
+
+<div class="iconemenu">
+<span class="material-symbols-outlined" style="font-size: 60px;">
+menu
+</span>
+</div>
+<!--- no SPAN eu posso colocar o tamanho do icone pelo proprio html e posso definir depois no css fica a criterito meu -->
+
+<nav class="menuoptions">
+<ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Sobre</a></li>
+    <li><a href="#">Contato</a></li>
+</ul>
+</nav>
+
+
+
+</Header>
+
+
+
+
+
+
+<form action="submit_form.php" method="post">
+    <label for="name">Nome:</label>
+    <input type="text" id="name" placeholder="Nome" name="name" required><br><br>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" placeholder="Email" name="email" required><br><br>
+
+    <label for="age">Idade:</label>
+    <input type="number" id="age" name="age" required><br><br>
+
+    <input type="submit" value="Enviar">
+</form>
+<div class="estados">
+<label for="cidades" >Cidades:</label>
+    <select name="opcoes"placeholder="Cidades" id="cidades">
+        <option disabled selected value> -- Selecione a Cidade -- </option>
+        <option value="Piraí do Sul">Piraí do Sul</option>
+        <option value="Jaguariaiva">Jaguariaiva</option>
+        <option value="Senges">Senges</option>
+        <option value="Taquarituba">Taquarituba</option>
+        <option value="Ponta Grossa">Ponta Grossa</option>
+        <option value="Curitiba">Curitiba</option>  
+    </select>
+    </div>
+<!---Para que a caixa de seleção seja seleciona corretamente sem ficar a opção do primeiro nome configurado, podemos criar a opção 
+DISABLED SELECTED VALUE para que o valor selecionado seja mostrado mais não seja selecionado para o envio da informação-->
+
+
+
+<br>
+<br>
+
+
+<div class="cargos">
+<h2 class="textocargos">Cargo do Colaborador</h2>
+<input  type="radio" value="cargos" id="Gerente Pf">
+<label for="Gerente Pf">Gerente Pf</label><br>
+<input type="radio" value="cargos" id="Gerente Pj" > 
+<label for="Gerente Pj"> Gerente Pj</label>
+<br>
+<input type="radio" value="Gerente Administrativo Financeiro" id="Gaf" name="cargo">
+<label for="gaf"> GAF </label>
+<br>
+<input type="radio" value="Gerente de Agencia" id="GA" name="cargo">
+<label for="GA"> GA</label>
+<br>
+<input type="radio" value="Coordenador Administrativo Financeiro" id="CAF" name="cargo">
+<label for="CAF">CAF</label>
+<br>
+<input type="radio" value="assistente de carteira" id="asssitente de carteira" name="cargo">
+<label for="assintente de carteira"> assistente de carteira</label><br>
+
+</div>
+
+<!---name e usado para deixar a seleção apenas para um radio , na hora de selecionar as opções eu selecionar apenas a qual eu preciso-->
+<div class="materiais">
+<h2 class="primer">Quantos materias corporativos vc possui </h2>
+
+<div class="caixinhas">
+<input type="checkbox" value="notebook" id="not" >
+<label for="not"> Notebook </label> <br>
+</div>
+
+<div class="caixinhas">
+<input type="checkbox" value="celular" id="cel">
+<label for="cel"> Celular </label><br>
+</div>
+<div class="caixinhas">
+<input type="checkbox" value="pcdemesa" id="desktop">
+<label for="desktop"> Desktop(Pc de Mesa) </label><br>
+</div>
+
+</div>
+
+
+   
+   
+<a href="https://wa.me/5543920002969?text=Ol%C3%A1%2C+Gostaria+de+Solicitar+um+orcamento"> <img class="whatsap" src="imagens/newwhat.jpg" alt="Logo do Whatsap"> </a>
+
+
+<button> <span class="material-symbols-outlined" style="font-size: 20px;" > download</span></button>
+
+<!-- Id e Class : duas maneiras diferentes de se declarar um elemento no Css,
+            ID ->  Vai corresponder a um unico elemento escrito no seu codigo 
+            Class -> Vai corresponder a quantos elementos vc quiser ou seja mais de um 
+Temos apenas que se atentar oque agente vai querer utilizar no codigo se e o id ou o class , vai depender 
+e claro da necessidade que estiver presente no momento da criação -->
+
+
+<input type="color" id="baradecor"
+name="baradecor" value="#ff0000">
+<!--- O input de cor tem a função de escolher uma cor para o elemento que eu quis definir !-->
+<footer>
+    <p>Copyright © 2026 - Todos os direitos reservados.</p>
+     <img class="logope" src="imagens/yttrelogo.png" alt="Logo da empresa"> </a>
+     <div class="redes"> 
+        <ul class="redesocial">
+            <li class="soci"><a class="facedi" href="#" target="_blank">Facebook</a></li>
+            <li class="soci"><a  class="facedi" href="#"target="_blank">Instagram</a></li>
+            <li class="soci"><a class="facedi" href="#" target="_blank">YouTube</a></li>
+        </ul>
+     </div>
+</footer>
+
+</body>
+</html>
